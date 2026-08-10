@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resistor Combinations - ตารางค่าความต้านทาน</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --background-color: #f8f9fa;
+            --text-color: #333;
+            --table-border: #e9ecef;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--background-color);
+            color: var(--text-color);
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+
+        h1 {
+            text-align: center;
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+
+        p.subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            color: var(--secondary-color);
+            border-bottom: 2px solid var(--secondary-color);
+            padding-bottom: 10px;
+            margin-top: 40px;
+        }
+
+        .table-responsive {
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            white-space: nowrap;
+        }
+
+        th, td {
+            padding: 12px 15px;
+            text-align: center;
+            border: 1px solid var(--table-border);
+        }
+
+        th {
+            background-color: var(--primary-color);
+            color: white;
+            font-weight: 600;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+
+        tr:hover {
+            background-color: #e9ecef;
+            transition: background-color 0.2s ease;
+        }
+
+        .highlight {
+            font-weight: bold;
+            color: var(--secondary-color);
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 0.9em;
+            color: #888;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>ตารางค่าความต้านทาน (Resistor Combinations)</h1>
+    <p class="subtitle">ค่าที่ได้จากการต่ออนุกรมและขนานด้วยตัวต้านทานค่าเดียวกัน</p>
+
+    <h2>กลุ่มที่ 1: ตัวต้านทานที่มีจำนวน 2 ตัว</h2>
+    <div class="table-responsive">
+        <table>
+            <thead>
+                <tr>
+                    <th>ชนิดของ R</th>
+                    <th>ต่อขนาน 2 ตัว (0.5R)</th>
+                    <th>ใช้ 1 ตัว (1R)</th>
+                    <th>ต่ออนุกรม 2 ตัว (2R)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td class="highlight">100 Ω</td><td>50 Ω</td><td>100 Ω</td><td>200 Ω</td></tr>
+                <tr><td class="highlight">1.5 kΩ</td><td>750 Ω</td><td>1.5 kΩ</td><td>3 kΩ</td></tr>
+                <tr><td class="highlight">2.4 kΩ</td><td>1.2 kΩ</td><td>2.4 kΩ</td><td>4.8 kΩ</td></tr>
+                <tr><td class="highlight">4.7 kΩ</td><td>2.35 kΩ</td><td>4.7 kΩ</td><td>9.4 kΩ</td></tr>
+                <tr><td class="highlight">1 MΩ</td><td>500 kΩ</td><td>1 MΩ</td><td>2 MΩ</td></tr>
+                <tr><td class="highlight">4.7 MΩ</td><td>2.35 MΩ</td><td>4.7 MΩ</td><td>9.4 MΩ</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <h2>กลุ่มที่ 2: ตัวต้านทานที่มีจำนวน 4 ตัว</h2>
+    <div class="table-responsive">
+        <table>
+            <thead>
+                <tr>
+                    <th>รูปแบบการต่อ (ตัวคูณ)</th>
+                    <th>220 Ω</th>
+                    <th>470 Ω</th>
+                    <th>1 kΩ</th>
+                    <th>10 kΩ</th>
+                    <th>100 kΩ</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td class="highlight">ขนาน 4 ตัว (0.25R)</td><td>55 Ω</td><td>117.5 Ω</td><td>250 Ω</td><td>2.5 kΩ</td><td>25 kΩ</td></tr>
+                <tr><td class="highlight">ขนาน 3 ตัว (~0.33R)</td><td>73.3 Ω</td><td>156.6 Ω</td><td>333.3 Ω</td><td>3.33 kΩ</td><td>33.3 kΩ</td></tr>
+                <tr><td class="highlight">ขนาน 2 ตัว (0.5R)</td><td>110 Ω</td><td>235 Ω</td><td>500 Ω</td><td>5 kΩ</td><td>50 kΩ</td></tr>
+                <tr><td class="highlight">(ขนาน2+อนุกรม1)//ขนาน1 (0.6R)</td><td>132 Ω</td><td>282 Ω</td><td>600 Ω</td><td>6 kΩ</td><td>60 kΩ</td></tr>
+                <tr><td class="highlight">(อนุกรม2//ขนาน1) (~0.67R)</td><td>146.6 Ω</td><td>313.3 Ω</td><td>666.6 Ω</td><td>6.66 kΩ</td><td>66.6 kΩ</td></tr>
+                <tr><td class="highlight">อนุกรม3//ขนาน1 (0.75R)</td><td>165 Ω</td><td>352.5 Ω</td><td>750 Ω</td><td>7.5 kΩ</td><td>75 kΩ</td></tr>
+                <tr><td class="highlight">ใช้ 1 ตัว (1R)</td><td>220 Ω</td><td>470 Ω</td><td>1 kΩ</td><td>10 kΩ</td><td>100 kΩ</td></tr>
+                <tr><td class="highlight">ขนาน3+อนุกรม1 (~1.33R)</td><td>293.3 Ω</td><td>626.6 Ω</td><td>1.33 kΩ</td><td>13.3 kΩ</td><td>133.3 kΩ</td></tr>
+                <tr><td class="highlight">ขนาน2+อนุกรม1 (1.5R)</td><td>330 Ω</td><td>705 Ω</td><td>1.5 kΩ</td><td>15 kΩ</td><td>150 kΩ</td></tr>
+                <tr><td class="highlight">(อนุกรม2//ขนาน1)+อนุกรม1 (~1.67R)</td><td>366.6 Ω</td><td>783.3 Ω</td><td>1.66 kΩ</td><td>16.6 kΩ</td><td>166.6 kΩ</td></tr>
+                <tr><td class="highlight">อนุกรม 2 ตัว (2R)</td><td>440 Ω</td><td>940 Ω</td><td>2 kΩ</td><td>20 kΩ</td><td>200 kΩ</td></tr>
+                <tr><td class="highlight">ขนาน2+อนุกรม2 (2.5R)</td><td>550 Ω</td><td>1.17 kΩ</td><td>2.5 kΩ</td><td>25 kΩ</td><td>250 kΩ</td></tr>
+                <tr><td class="highlight">อนุกรม 3 ตัว (3R)</td><td>660 Ω</td><td>1.41 kΩ</td><td>3 kΩ</td><td>30 kΩ</td><td>300 kΩ</td></tr>
+                <tr><td class="highlight">อนุกรม 4 ตัว (4R)</td><td>880 Ω</td><td>1.88 kΩ</td><td>4 kΩ</td><td>40 kΩ</td><td>400 kΩ</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <div class="footer">
+        <p>หมายเหตุ: สัญลักษณ์ // หมายถึงการต่อขนานกัน ส่วน + หมายถึงการต่ออนุกรมกัน</p>
+    </div>
+</div>
+
+</body>
+</html>
